@@ -33,7 +33,7 @@ Free (keyless) Roblox vehicle exploit script ([`sorrelhub/CarEx`](https://github
 
 ## SH:Script
 
-Lineup of game-specific Roblox scripts by Sorrel Hub (mostly PvE and similar scripts targeting individual games); first scripts published `19-23.08.2026`.
+Lineup of game-specific Roblox scripts by Sorrel Hub (mostly PvE and similar scripts targeting individual games); first script (`Power Your City`) released on `11.08.2026`.
 
 ## Sorreal / Sorreal Tunnel
 

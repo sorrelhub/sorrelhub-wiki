@@ -111,13 +111,13 @@ Sorrel Hub dropped the `NextGen` label and returned to plain `Sorrel Hub`, resta
 
 Forum discontinued.
 
-### 07-08~
+### July-August~
 
 Private work was underway 24/7 on an unannounced secret project (details undisclosed 🤫).
 
-### 19-23.08
+### 11.08
 
-The first Sorrel Hub scripts (`SH:Script`) were published.
+The first Sorrel Hub script (`SH:Script`, for `Power Your City`) was released.
 
 ### 23.08
 
