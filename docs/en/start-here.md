@@ -36,5 +36,5 @@ Sorrel Hub evolved across server reboots, branding updates, and standalone relea
 ## Ownership Across Eras
 
 - **Winner** (`Alfredo Swagger`, `wxnvxa`): founder and sole current owner of Sorrel Hub.
-- **Lox** (`lox_228`, `kasacheok_228`): co-owner of the original pre-NextGen server until its deletion; did not create either the old or later Sorrel Hub.
+- **Lox** (`lox_228`, `kasacheok_228`): co-owner of the original server (`24.12.2024` to `01.06.2025`) and the revival stage (`27.08.2025`) before the NextGen era.
 - **Lovey0x**: former co-owner during an earlier stage; left the post (or got removed) on `21.10.2026`.

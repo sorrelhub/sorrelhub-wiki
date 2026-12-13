@@ -11,7 +11,7 @@ All decisions regarding the project, branding, domains, infrastructure, and asso
 ## Historical Co-Owners & Staff
 
 - **Lovey0x (`Lovey0x81nary`):** former co-owner during an earlier post-2025 stage. Left the co-owner post and `S.H.I.T.` (`Sorrel Hub Internal Team`), or got removed, on `21.10.2026`.
-- **Lox (`lox_228`, `kasacheok_228`):** co-owner of the deleted original Discord server during the pre-NextGen era (`2024` to `01.06.2025`). Did not create either the old or later Sorrel Hub.
+- **Lox (`lox_228`, `kasacheok_228`):** co-owner of the original Discord server (`24.12.2024` to `01.06.2025`) and the revival stage (`27.08.2025`) during the pre-NextGen era.
 - **Kors (`Kros`):** former Admin and "Manager" of Sorrel Hub. Left `S.H.I.T.` (`Sorrel Hub Internal Team`) voluntarily, or got removed, on `21.10.2026`.
 
 ## What Ownership Means

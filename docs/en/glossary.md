@@ -18,11 +18,11 @@ Creator and sole owner of Sorrel Hub.
 
 ## Lovey0x
 
-Former co-owner of Sorrel Hub during an earlier stage. Left the co-owner post, or got removed, on `21.10.2026`.
+Author of `LoveyWare` and former co-owner of Sorrel Hub during an earlier stage. Left the co-owner post, or got removed, on `21.10.2026`.
 
 ## Lox / lox_228 / kasacheok_228
 
-Co-owner of the original Sorrel Hub. Did not create either the old or later Sorrel Hub. Inside-joke lore: Chief Scammer of Sorrel Obby, owner of `"Micro%Loan%"` (`Микро%Займ%`), member of group 548 `"KollektorOk"` (debt collectors), and holder of the `"Roflik"` (meme) title.
+Co-owner of the original Sorrel Hub (`24.12.2024` to `01.06.2025`) and the revival stage (`27.08.2025`). Inside-joke lore: Chief Scammer of Sorrel Obby, owner of `"Micro%Loan%"` (`Микро%Займ%`), member of group 548 `"KollektorOk"` (debt collectors), and holder of the `"Roflik"` (meme) title.
 
 ## Kors / Kros
 
@@ -51,6 +51,10 @@ Early alternate spelling of `WinWare` used around the launch of the first websit
 ## WinWare:PVE
 
 Separate early project (`23.11.2025`), unrelated to the main `WinWare`: a farming script for `Build A Boat For Treasure`. Discontinued.
+
+## LoveyWare
+
+Side Roblox project by former co-owner `Lovey0x` during his time in Sorrel Hub (`24.11.2025` to early `2026`); not a Sorrel Hub product.
 
 ## Predict TP and Target ESP
 

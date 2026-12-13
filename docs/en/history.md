@@ -16,7 +16,7 @@ Winner's first Roblox game `Щавель обби` (Sorrel Obby) was created.
 
 Official founding date of Sorrel Hub.
 
-The original Sorrel Hub started as a Discord server for the Roblox game `Щавель обби` (Sorrel Obby) and future places, functioning as a game community hub before shifting toward web/dev tools later on.
+The original Sorrel Hub started as a Discord server for the Roblox game `Щавель обби` (Sorrel Obby) and future places, functioning as a game community hub before shifting toward web/dev tools later on. On the same day, Lox (`lox_228`) was appointed co-owner of the server.
 
 ## 2025
 
@@ -24,11 +24,11 @@ The original Sorrel Hub started as a Discord server for the Roblox game `Щав�
 
 Old Sorrel Hub was officially deleted.
 
-Before deletion, Lox / `lox_228` served as co-owner of the old server during the pre-NextGen era. He did not create either the old or later Sorrel Hub.
+Before deletion, Lox / `lox_228` served as co-owner of the old server during the pre-NextGen era.
 
 ### 27.08
 
-Sorrel Hub was rebuilt with an attempt to reach an English-speaking audience, serving as the early foundation for the NextGen era.
+Sorrel Hub was rebuilt with an attempt to reach an English-speaking audience, serving as the early foundation for the NextGen era; Lox (`lox_228`) also served as co-owner during the revival stage.
 
 During this same period, the focus shifted toward Roblox scripting.
 
