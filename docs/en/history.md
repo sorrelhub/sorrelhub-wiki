@@ -34,6 +34,12 @@ Sorrel Hub was rebuilt with an attempt to reach an English-speaking audience, se
 
 During this same period, the focus shifted toward Roblox scripting.
 
+### 11.09
+
+![](../../assets/history/11-09-2025-1.jpg)
+
+![](../../assets/history/11-09-2025-2.jpg)
+
 ### 03.11
 
 `Simple ESP` was released: Winner's first public Roblox script.
