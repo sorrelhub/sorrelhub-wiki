@@ -16,7 +16,7 @@ Sorrel Hub is an independent developer ecosystem founded and owned by **Winner**
 - `SHProtect AntiCheat`: server-first Roblox anti-cheat (`sorrelhub/shprotect-ac`).
 - `CustomRPCLuau`: universal Discord RPC script for Roblox via `Bloxstrap` (`sorrelhub/CustomRPCLuau`).
 - `Forum`: discontinued (`08.07.2026`).
-- `ExploitRPC`: discontinued (`10.02.2026`).
+- `ExploitRPC`: open-source Electron app for Discord Rich Presence (`10.02.2026`, later discontinued).
 
 ## Main Stages
 

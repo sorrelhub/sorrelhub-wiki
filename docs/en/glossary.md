@@ -32,6 +32,14 @@ Former Admin and "Manager" of Sorrel Hub (`SH`). Stepped down voluntarily, or go
 
 Winner's first public Roblox script, released on `03.11.2025`.
 
+## SimpleTargetESP
+
+Open-source early Target ESP script (`18.11.2025`), predecessor to `Predict TP and Target ESP` and `TargetWare`.
+
+## AnimatronicESP
+
+Open-source Roblox micro-script (`22.11.2025`) for highlighting animatronic models.
+
 ## WinWare / WW (RU: винвар, сВинВар, вв)
 
 Roblox/Luau line focused on HvH, visuals, and gameplay modules (RU nicknames: `винвар`, `вв`, and `сВинВар`, punning on `свин` "pig"). Under maintenance since `19.04.2026` 😬 (trying to pretend I haven't abandoned it).
@@ -42,7 +50,7 @@ Early alternate spelling of `WinWare` used around the launch of the first websit
 
 ## WinWare:PVE
 
-First WinWare release (`23.11.2025`), a farming script for `Build A Boat For Treasure`. Discontinued.
+Separate early project (`23.11.2025`), unrelated to the main `WinWare`: a farming script for `Build A Boat For Treasure`. Discontinued.
 
 ## Predict TP and Target ESP
 
@@ -70,7 +78,7 @@ Universal Luau script for overriding and customizing Discord Rich Presence in Ro
 
 ## ExploitRPC
 
-Standalone open-source Electron app for displaying Roblox injector activity in Discord Rich Presence. Discontinued (`10.02.2026`).
+Standalone open-source Electron app for displaying Roblox injector activity in Discord Rich Presence (`10.02.2026`; later discontinued).
 
 ## Forum
 

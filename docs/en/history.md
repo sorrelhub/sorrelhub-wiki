@@ -48,9 +48,21 @@ During this same period, the focus shifted toward Roblox scripting.
 
 Winner's Discord account, which anchored the Sorrel Hub server base, received a permanent ban, closing that base and triggering the next reboot.
 
+### 18.11
+
+`SimpleTargetESP` was released: an early Target ESP script and predecessor to `Predict TP and Target ESP` and `TargetWare`.
+
+### 19.11
+
+`PredictTP` was released: an early movement/teleport prediction script that, together with `SimpleTargetESP`, formed the basis for `Predict TP and Target ESP` and `TargetWare`.
+
 ### 21.11
 
 Start of the `Sorrel Hub: NextGen` reboot era (`NSW x SH` served briefly as a transition name).
+
+### 22.11
+
+`AnimatronicESP` was released: a micro Roblox script for highlighting animatronic models.
 
 ### 23.11
 
@@ -95,7 +107,7 @@ First anniversary of Sorrel Hub (`24.12.2024`).
 
 ### 10.02
 
-ExploitRPC discontinued.
+`ExploitRPC` was released: an open-source Electron app for displaying Roblox injector activity in Discord Rich Presence.
 
 ### 18.04
 
@@ -125,11 +137,19 @@ Forum discontinued.
 
 Private work was underway 24/7 on an unannounced secret project (details undisclosed 🤫).
 
+### 03.08
+
+Published the server-first Roblox anti-cheat `SHProtect AntiCheat` (`sorrelhub/shprotect-ac`).
+
+### 04.08
+
+Created `Sorreal Tunnel`: an ngrok-style relay tunnel for internal use.
+
 ### 11.08
 
 The first Sorrel Hub script (`SH:Script`, for `Power Your City`) was released.
 
-### 23.08
+### 23-24.08
 
 Created `CustomRPCLuau`: a universal Discord RPC script for Roblox via `Bloxstrap`.
 

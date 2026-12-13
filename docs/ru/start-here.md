@@ -16,7 +16,7 @@ Sorrel Hub: независимая dev-экосистема, основанна�
 - `SHProtect AntiCheat`: серверный Roblox-античит (`sorrelhub/shprotect-ac`).
 - `CustomRPCLuau`: универсальный Discord RPC-скрипт для Roblox через `Bloxstrap` (`sorrelhub/CustomRPCLuau`).
 - `Форум`: закрыт (`08.07.2026`).
-- `ExploitRPC`: закрыт (`10.02.2026`).
+- `ExploitRPC`: открытое Electron-приложение для Discord Rich Presence (`10.02.2026`, позже закрыт).
 
 ## Основные этапы
 
