@@ -4,140 +4,127 @@ title: History
 
 # History
 
-Some dates are approximate when marked with `~`.
+Approximate dates are marked with `~`.
 
 ## 2024
 
-### 2024-12-24
+### 03.10
+
+Winner's first Roblox game `Щавель обби` (Sorrel Obby) was created.
+
+### 24.12
 
 Official founding date of Sorrel Hub.
 
-The first Sorrel Hub was created as a Discord server for Winner's Roblox game `Щавель обби` and for other future places. At this stage, it was not a script hub and not yet a web/dev ecosystem.
+The original Sorrel Hub started as a Discord server for the Roblox game `Щавель обби` (Sorrel Obby) and future places, functioning as a game community hub before shifting toward web/dev tools later on.
 
-The name came from two parts: `sorrel`, the plant, and `hub`, a place where players, updates, places, and future projects could gather. The meaning was closer to a game community server than the current Sorrel Hub.
+Little is known about the history of Sorrel Hub (`SH`) before `01.06.2025`, which is why the 2024 section is so sparse.
 
 ## 2025
 
-### 2025-06-01 00:00 Asia/Yekaterinburg
+### 01.06 00:00 Yekaterinburg (GMT+5)
 
 Old Sorrel Hub was officially deleted.
 
-Before deletion, Lox / `lox_228` was co-owner of old Sorrel Hub. He belongs to the pre-NextGen era and was not the creator of either the old or current Sorrel Hub.
+Before deletion, Lox / `lox_228` served as co-owner of the old server during the pre-NextGen era. He did not create either the old or later Sorrel Hub.
 
-### September-October 2025~
+### 27.08
 
-Sorrel Hub was created again with an attempt to adapt it for an English-speaking audience. This can be treated as an early seed of the later NextGen era.
+Sorrel Hub was rebuilt with an attempt to reach an English-speaking audience, serving as the early foundation for the NextGen era.
 
-This is the period when Sorrel Hub started moving away from being a game server around `Щавель обби` and toward its current form: Roblox scripts, web, backend/API, UI, AI, and separate tools.
+During this same period, the focus shifted toward Roblox scripting.
 
-### 2025-11-11
+### 11.11
 
-Winner's Discord account, which the Sorrel Hub base depended on, received a permanent ban.
+Winner's Discord account, which anchored the Sorrel Hub server base, received a permanent ban, closing that base and triggering the next reboot.
 
-After that, the server base was closed, and the project had a reason to restart again.
+### 21.11
 
-### 2025-11-21
+Start of the `Sorrel Hub: NextGen` reboot era (`NSW x SH` served briefly as a transition name).
 
-Start of the `Sorrel Hub: NextGen` reboot era.
+### 23.11
 
-`NSW x SH` was only a brief transition name before NextGen.
-
-### 2025-11-23
-
-`WinWare:PVE` was created.
-
-Idea: a farming script for supported places. In practice, the farm was made for `Build A Boat For Treasure`.
+`WinWare:PVE` was created as a farming script targeting `Build A Boat For Treasure`.
 
 Facts:
 
 - UI: `Luna UI`
-- status: discontinued
-- key system: existed
-- old key: `burbok`
-- according to Winner, the script still works
+- current status: discontinued
+- key system: active at the time (old key: `burbok`)
+- the script itself still works since it is hosted on a GitHub repository
 
-### 2025-11-24
+### 24.11
 
-The first Sorrel Hub website was created with a focus on WinWare / WinningWare.
+The first Sorrel Hub website launched with a focus on WinWare.
 
-- development style: vibe coding
+### 15.12
 
-On the same day, Lovey0x officially published LoveyWare for `Violence District`.
+Official domain `sorrelhub.xyz` went live.
 
-### 2025-12-08
-
-LoveyWare received an update:
-
-- new key system
-- more modules
-
-### 2025-12-15
-
-The official domain appeared:
-
-```txt
-sorrelhub.xyz
-```
-
-### 2025-12-17
+### 17.12
 
 Roblox chat was blocked for users from Russia.
 
-### 2025-12-18
+### 24.12
 
-Lovey0x announced that LoveyWare was going into an indefinite no-update break while the team tried to solve the Roblox chat block problem in Russia.
+First anniversary of Sorrel Hub (`24.12.2024`).
 
-Meaning of the post:
-
-- LoveyWare was not closing forever.
-- Updates were paused.
-- The Roblox chat block became the priority.
-- LoveyWare would return if chat was bypassed or unbanned.
-
-### 2025-12-24
-
-Official Sorrel Hub birthday. This is the anniversary of the 2024-12-24 founding date.
-
-### 2025-12-31
+### 31.12
 
 `WinWare Pre-Alpha Test` was officially announced.
 
 ## 2026
 
-### 2026-01-01
+### 01.01
 
-Lovey0x said LoveyWare would continue updating, but would no longer work with `Violence District`. The focus would move to less popular or easier games.
+`WinWare Pre-Alpha Test` reopened for an indefinite period.
 
-On the same day, `WinWare Pre-Alpha Test` was reopened for an indefinite period.
+### 05.01
 
-### 2026-01-05
+`sorrelhub.xyz` moved to v2 with a redesign, recode, and updated site architecture.
 
-The `sorrelhub.xyz` website officially moved to v2:
+### 10.02
 
-- redesign
-- recode
-- updated structure
+ExploitRPC discontinued.
 
-### 2026-02-10
+### 18.04
 
-ExploitRPC is discontinued.
+`TargetWare` was officially created and published, growing out of earlier `predict tp and target esp` work.
 
-### 2026-04-18
+### 19.04
 
-`TargetWare` was officially created and published.
+`WinWare` was put into maintenance mode.
 
-Before that, it existed as `predict tp` and `target esp`.
+### 01.06
 
-### 2026-06-01
+Traditional Sorrel Hub deletion event: a new Russian server was created and deleted as a recurring community tradition.
 
-A traditional Sorrel Hub deletion event was held: a new Russian server was created to be deleted as part of the tradition.
+### 16.06 16:00 Yekaterinburg (GMT+5)
 
-### 2026-06-16 16:00 UTC+5
+Sorrel Hub dropped the `NextGen` label and returned to plain `Sorrel Hub`, restarting Discord servers, website updates, and version numbering separately from the old NextGen line.
 
-Sorrel Hub stopped using `NextGen` as its current public positioning. From this point forward, the public brand is plain `Sorrel Hub`.
+### 02.07
 
-New Discord servers, the website, and versions are treated as restarted from this point. Older NextGen context, servers, site versions, and version numbers remain part of history and should not be mixed into the new Sorrel Hub version line.
+`CarEx` / `Car Exploit` was created.
 
-### 2026-07-08
+### 08.07
 
 Forum discontinued.
+
+### 19-23.08
+
+The first Sorrel Hub scripts (`SH:Script`) were published.
+
+### 23.08
+
+Created `CustomRPCLuau`: a universal Discord RPC script for Roblox via `Bloxstrap`.
+
+### 21.10
+
+Public `Sorrel Hub` operations officially closed. Ownership of the brand, repositories, and all associated work stays solely with Winner.
+
+Lovey0x and Kors left `S.H.I.T.` (`Sorrel Hub Internal Team`) voluntarily or were removed.
+
+### 24.12
+
+`V2FpdA==`

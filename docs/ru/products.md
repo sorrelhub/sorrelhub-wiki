@@ -4,83 +4,61 @@ title: Продукты
 
 # Продукты
 
-## Sorrel Hub
-
-Главный бренд и зонтик для всей экосистемы.
-
-Исторически Sorrel Hub начался как Discord-сервер для Roblox-игры `Щавель обби` и будущих плейсов Winner. Это важная деталь, потому что старый Sorrel Hub был не про script hub в нынешнем смысле. Он был больше про комьюнити вокруг игры и будущих Roblox-проектов.
-
-Позже, примерно в сентябре-октябре 2025, Sorrel Hub начал превращаться в проект под Roblox scripts, web, backend/API и другие dev-направления.
-
-Направления:
-
-- web
-- backend/API
-- Luau / Roblox scripts
-- UI/UX
-- AI tools
-- desktop/tools experiments
-
-## Sorrel Hub после 2026-06-16
-
-Текущий этап Sorrel Hub начинается после `2026-06-16 16:00 UTC+5`.
-
-Winner и Lovey0x остаются владельцами и финальным направлением Sorrel Hub. Lox / `lox_228` относится к pre-NextGen эпохе как co-owner старого Sorrel Hub до конца той эпохи, но не был создателем ни старого, ни текущего Sorrel Hub.
-
-`NextGen` лучше понимать как название предыдущего chapter/reboot. После точки перезапуска новые Discord-серверы, сайт и версии ведутся как новая линейка Sorrel Hub.
+Проекты и направления экосистемы Sorrel Hub (подробная хронология в [Истории](history.md)).
 
 ## WinWare
 
-WinWare - Roblox/Luau направление с фокусом на HvH, Visuals и связанные модули.
+Направление под Roblox на Luau с акцентом на HvH, визуалы и игровые модули.
 
-Если объяснять проще, WinWare не стоит описывать только как farming script. У него была PVE-история, но текущий смысл направления шире: визуалы, HvH-логика, gameplay modules, UI и Roblox/Luau эксперименты.
+Первая ранняя версия начиналась с PVE-фарма, но основной WinWare вырос шире: боевые и мувмент-модули, визуалы и собственный кастомный UI. Не вышел.
 
-Известные этапы:
+Основные этапы:
 
-- `WinWare:PVE` - первая версия, создана 2025-11-23.
-- `WinWare Pre-Alpha Test` - объявлен 2025-12-31 и снова открыт 2026-01-01.
-
-`WinWare:PVE` был farming script для `Build A Boat For Treasure`, использовал `Luna UI`, имел key system и сейчас discontinued.
-
-## LoveyWare
-
-LoveyWare - направление Lovey0x, а не просто "один скрипт".
-
-Если WinWare описывать через HvH/Visuals, то LoveyWare лучше описывать как bypass-oriented направление и набор модулей вокруг этого подхода. Это часть текущей истории Sorrel Hub, потому что Lovey0x является co-owner Sorrel Hub, а не просто автором отдельного файла.
-
-Факты:
-
-- опубликован 2025-11-24
-- первая цель: `Violence District`
-- 2025-12-08 получил новую key system и больше модулей
-- 2026-01-01 объявлено, что LoveyWare больше не будет работать с `Violence District`
-- новый фокус: менее популярные или более простые игры
+- `WinWare:PVE`: самая первая версия (`23.11.2025`), фарм-скрипт под `Build A Boat For Treasure` на `Luna UI` со старой системой ключей. Закрыт.
+- `WinWare Pre-Alpha Test`: анонсирован `31.12.2025` и повторно открыт `01.01.2026`.
+- С `19.04.2026`: переведён на тех. работы.
 
 ## TargetWare
 
-TargetWare вырос из `predict tp` и `target esp`.
+Проект, выросший из механик `predict tp` и `target esp`.
 
 Факты:
 
-- официально создан и опубликован 2026-04-18
-- статус: partially discontinued
-- связан с Roblox gameplay modifications и script analysis
-- ранние тесты predict tp стали частью истории знакомства Winner и Lovey0x
+- официально вышел `18.04.2026`
+- статус: частично заморожен
+
+## CarEx
+
+Бесплатный (keyless) Roblox vehicle-скрипт ([`sorrelhub/CarEx`](https://github.com/sorrelhub/CarEx)), созданный `02.07.2026`. Есть универсальный билд и сборка под `Car Crash Simulator V3` (`Speed`, `Car Fly`, `Air Control`, прыжки/отскок и ноклип).
+
+## SH:Script
+
+Линейка скриптов от Sorrel Hub для Roblox (в основном PvE и похожие) под конкретные плейсы; первые скрипты опубликованы `19-23.08.2026`.
+
+## Sorreal / Sorreal Tunnel
+
+Временное название для релей-туннеля по типу ngrok (`sorreal.online`), а также один из лозунгов Sorrel Hub.
 
 ## SHProtect AntiCheat
 
-SHProtect AntiCheat - отдельное Roblox-направление Sorrel Hub для защиты игровых серверов от подозрительного движения, злоупотребления RemoteEvent и части клиентских вмешательств.
+Серверный Roblox-античит для защиты плейсов от эксплойтов движения.
 
-Проект построен вокруг серверной проверки. В него входят детекторы скорости, телепорта, fly/hover, infinite jump, noclip, fling, CFrame-движения и remote spam. Клиентский watchdog отправляет heartbeat и ограниченные отчеты о состоянии, но не является самостоятельной границей безопасности.
+Проверки охватывают спидхак, телепорты, полёт, бесконечный прыжок, ноклип, флинг и подмену `CFrame`. Клиентский watchdog шлёт только heartbeat и базовые проверки, а все решения принимаются на сервере. Клиентская часть не развита.
 
-Пороговые значения и реакция на нарушения вынесены в конфигурацию. Для легитимных телепортов, dash, knockback и scripted motion предусмотрены exemption tags, чтобы игровые механики не конфликтовали с проверками.
+Исходники: [`sorrelhub/shprotect-ac`](https://github.com/sorrelhub/shprotect-ac).
 
-Исходный код опубликован в репозитории [`sorrelhub/shprotect-ac`](https://github.com/sorrelhub/shprotect-ac). Это инфраструктурный Roblox-проект, а не пользовательский script hub.
+## Форум
 
-## Forum
+Закрыт (`08.07.2026`).
 
-Forum - discontinued.
+## CustomRPCLuau
+
+Универсальный Luau-скрипт для кастомного Discord Rich Presence в Roblox через `Bloxstrap` ([`sorrelhub/CustomRPCLuau`](https://github.com/sorrelhub/CustomRPCLuau)), созданный `23.08.2026`.
 
 ## ExploitRPC
 
-ExploitRPC - discontinued.
+Закрыт (`10.02.2026`).
+
+## Примечание
+
+`LoveyWare` (проект `Lovey0x`) сюда не входит, так как не является продуктом Sorrel Hub.

@@ -1,57 +1,89 @@
----
-title: Glossary
----
-
 # Glossary
 
-## Sorrel Hub / SH
+## Sorrel Hub / SH (RU: СХ)
 
-Main brand and project ecosystem. Original Sorrel Hub was a Discord server for the Roblox game `Щавель обби` and future places, not a script hub.
+Main brand and project ecosystem founded by Winner (`24.12.2024` to `21.10.2026`).
 
 ## Sorrel Hub: NextGen
 
-Previous Sorrel Hub reboot era. It is historical context after `2026-06-16 16:00 UTC+5`.
+Previous reboot era (`21.11.2025` to `16.06.2026`). Treated as historical context after the `16.06.2026` reset.
 
-## Winner / Alfredo Swagger
+## Щавель обби (Sorrel Obby)
 
-Winner / Alfredo Swagger - creator of original Sorrel Hub and one of the owners of the current Sorrel Hub.
+Winner's first Roblox obby game, created on `03.10.2024` (named after *sorrel*, the sour green herb). The Discord server created around it on `24.12.2024` was the starting point of Sorrel Hub.
+
+## Winner / Alfredo Swagger / Wxnvxa
+
+Creator and sole owner of Sorrel Hub.
 
 ## Lovey0x
 
-Co-owner of the current Sorrel Hub and owner of the LoveyWare direction.
+Former co-owner of Sorrel Hub during an earlier stage. Left the co-owner post, or got removed, on `21.10.2026`.
 
-## Lox / lox_228
+## Lox / lox_228 / kasacheok_228
 
-Co-owner of old Sorrel Hub during the pre-NextGen era until the end of that era. Not the creator of either the old or current Sorrel Hub.
+Co-owner of the original Sorrel Hub. Did not create either the old or later Sorrel Hub. Inside-joke lore: Chief Scammer of Sorrel Obby, owner of `"Micro%Loan%"` (`Микро%Займ%`), member of group 548 `"KollektorOk"` (debt collectors), and holder of the `"Roflik"` (meme) title.
 
-## WinWare / WW
+## Kors / Kros
 
-Roblox/Luau direction focused on HvH, Visuals, and related modules.
+Former Admin and "Manager" of Sorrel Hub (`SH`). Stepped down voluntarily, or got removed, on `21.10.2026`.
+
+## WinWare / WW (RU: винвар, сВинВар, вв)
+
+Roblox/Luau line focused on HvH, visuals, and gameplay modules (RU nicknames: `винвар`, `вв`, and `сВинВар`, punning on `свин` "pig"). Under maintenance since `19.04.2026` 😬 (trying to pretend I haven't abandoned it).
+
+## WinningWare
+
+Early alternate spelling of `WinWare` used around the launch of the first website (`24.11.2025`).
 
 ## WinWare:PVE
 
-First WinWare version, created on 2025-11-23.
+First WinWare release (`23.11.2025`), a farming script for `Build A Boat For Treasure`. Discontinued.
 
-## LoveyWare / LW
+## Predict TP and Target ESP
 
-Lovey0x's direction focused on bypass-oriented modules and similar tooling.
+Early Roblox script combining `predict tp` / `predict strafe` and `target esp` (classic Minecraft RU cheat-client style: Nursultan, Celestial/"Incelka", Catlavan, Dimasik Client, etc.). Listed separately on the early site as `Closed` before evolving into `TargetWare`. 
 
 ## TargetWare
 
-A project that grew from `predict tp` and `target esp`.
+Project built around `Predict TP` and `Target ESP`. Discontinued (probably). Also served as the free version of WinWare.
 
-## NSW
+## CarEx
 
-`NeverStopWinning`.
+Free (keyless) Roblox vehicle exploit script ([`sorrelhub/CarEx`](https://github.com/sorrelhub/CarEx)). Ships both a universal build and a dedicated `Car Crash Simulator V3` build; includes speed boost (`Speed`), `Car Fly`, `Air Control` (pitch/yaw/roll), `Vehicle Jump` / `Bounce Mode`, and noclip through other cars, players, and map obstacles. Waiting on an update that'll make setup and everything else simpler))
 
-## NSW x SH
+## SH:Script
 
-Brief transition name before `Sorrel Hub: NextGen`.
+Lineup of game-specific Roblox scripts by Sorrel Hub (mostly PvE and similar scripts targeting individual games).
+
+## Sorreal / Sorreal Tunnel
+
+A Sorrel Hub slogan, as well as a temporary name for an ngrok-style relay tunnel (`sorreal.online`).
+
+## CustomRPCLuau
+
+Universal Luau script for overriding and customizing Discord Rich Presence in Roblox games via `Bloxstrap` ([`sorrelhub/CustomRPCLuau`](https://github.com/sorrelhub/CustomRPCLuau)), supporting automatic `leaderstats` updates (AI slapped some bullshit together for testing), custom artwork, and game RPC override.
+
+## ExploitRPC
+
+Standalone open-source Electron app for displaying Roblox injector activity in Discord Rich Presence. Discontinued (`10.02.2026`).
+
+## Forum
+
+Standalone ecosystem forum on `forum.sorrelhub.xyz`. Discontinued (`08.07.2026`).
+
+## SHProtect / Shprot / Shproty
+
+Sorrel Hub's shield layer. Covers script and app protection against cracking and dumping, a VPN line, and a standalone server-first Roblox anti-cheat (`sorrelhub/shprotect-ac`). Funny coincidence with Russian **`шпроты`** (*sprats*): `Sorrel Hub Protect` -> `SHProtect` -> `SHProt`.
 
 ## Loader
 
-Backend mechanism that serves script code to the client.
+Backend mechanism for verifying access (keys, subscriptions, HWID) and delivering code to clients together with `SHProtect`.
 
-## SHProtect
+## NSW
 
-Custom loader/source-code protection.
+`NeverStopWinning`. Just a fucking badass word and slogan.
+
+## NSW x SH
+
+Brief transition name before `Sorrel Hub: NextGen`. Made up purely for the lulz at random; I don't even remember why anymore.

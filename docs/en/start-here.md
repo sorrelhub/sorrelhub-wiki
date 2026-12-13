@@ -4,55 +4,37 @@ title: Start Here
 
 # Start Here
 
-Sorrel Hub is a developer ecosystem by Winner and Lovey0x. The original Sorrel Hub did not start as a script hub. It started as a Discord server for Winner's Roblox game `Щавель обби` and future places.
-
-The original idea was simple: there was a Roblox game, and it needed a server, a community, a place for updates, and a base for future projects. At that point, `hub` meant a center around the game and future places, not a script hub.
-
-Only around September-October 2025 did Sorrel Hub move away from the game Discord server format and become closer to its current shape: Roblox scripts, web, backend/API, UI, AI, WinWare, LoveyWare, TargetWare, and separate tools.
+Sorrel Hub is an independent developer ecosystem founded and owned by **Winner**. See [History](history.md) for the full timeline and [Products](products.md) for the project breakdown.
 
 ## Short Version
 
-- `Sorrel Hub` - the main brand.
-- `Sorrel Hub: NextGen` - the previous reboot era.
-- `WinWare` - Roblox/Luau project line focused on HvH, Visuals, and related modules.
-- `LoveyWare` - Lovey0x's project line focused on bypass-oriented modules and similar tooling.
-- `TargetWare` - a project that grew from predict tp and target esp, partially discontinued.
-- `Forum` - discontinued.
-- `ExploitRPC` - discontinued.
+- `WinWare`: Roblox/Luau line focused on HvH, visuals, and gameplay modules (never released; under maintenance since `19.04.2026`).
+- `TargetWare`: Roblox project built from `predict tp` and `target esp` (partially discontinued).
+- `CarEx`: free (keyless) Roblox vehicle script (`sorrelhub/CarEx`).
+- `SH:Script`: game-specific Roblox scripts (mostly PvE and similar).
+- `Sorreal / Sorreal Tunnel`: slogan and temporary name for an ngrok-style relay tunnel (`sorreal.online`).
+- `SHProtect AntiCheat`: server-first Roblox anti-cheat (`sorrelhub/shprotect-ac`).
+- `CustomRPCLuau`: universal Discord RPC script for Roblox via `Bloxstrap` (`sorrelhub/CustomRPCLuau`).
+- `Forum`: discontinued (`08.07.2026`).
+- `ExploitRPC`: discontinued (`10.02.2026`).
 
-## Why The History Has Several Reboots
+## Main Stages
 
-Sorrel Hub did not start as a finished commercial product. It grew through Discord servers, Roblox scripts, visual redesigns, restarts, and new names.
+Sorrel Hub evolved across server reboots, branding updates, and standalone releases:
 
-Main eras:
+1. Original Discord server around `Щавель обби` (Sorrel Obby, `24.12.2024`).
+2. Deletion of the old server (`01.06.2025`).
+3. English-audience revival attempt (`27.08.2025`).
+4. `Sorrel Hub: NextGen` (`21.11.2025`).
+5. Post-NextGen reset as plain `Sorrel Hub` (`16.06.2026 16:00 Yekaterinburg (GMT+5)`).
+6. Official public closure (`21.10.2026`).
 
-1. The first idea and old Sorrel Hub.
-2. Official deletion of old Sorrel Hub.
-3. English-audience revival attempt.
-4. `Sorrel Hub: NextGen`.
-5. Sorrel Hub after `2026-06-16 16:00 UTC+5`, with Discord servers, website, and versions restarted.
+## NextGen Reset (`16.06.2026`)
 
-## What NextGen Means
+`NextGen` was the name of the previous reboot era. After `16.06.2026 16:00 Yekaterinburg (GMT+5)`, the brand dropped `NextGen` and restarted version numbering separately from the old `NextGen` line.
 
-`NextGen` was the name of the previous reboot era. It is not the current public brand after `2026-06-16 16:00 UTC+5`.
+## Ownership Across Eras
 
-Read it like this:
-
-```txt
-Sorrel Hub - main brand
-NextGen - previous chapter/reboot
-```
-
-The current public name is just `Sorrel Hub`.
-
-## Who Created Which Era
-
-It is important not to mix the old and current eras.
-
-The original Sorrel Hub was connected to Winner and his Roblox game `Щавель обби`. In the pre-NextGen era, Lox / `lox_228` was a co-owner of old Sorrel Hub until the end of that era, but he was not the creator of either the old or current Sorrel Hub.
-
-The current Sorrel Hub is directed by Winner and Lovey0x. Lovey0x is not just "the person with a script"; he is a co-owner of the current Sorrel Hub and the owner of the LoveyWare direction.
-
-## Current Reset Point
-
-After `2026-06-16 16:00 UTC+5`, Sorrel Hub is no longer positioned as `NextGen`. New Discord servers, the website, and versions are treated as restarted from that point. Older NextGen versions and public context belong to the previous chapter and should not be mixed into the new version line.
+- **Winner** (`Alfredo Swagger`, `wxnvxa`): founder and sole current owner of Sorrel Hub.
+- **Lox** (`lox_228`, `kasacheok_228`): co-owner of the original pre-NextGen server until its deletion; did not create either the old or later Sorrel Hub.
+- **Lovey0x**: former co-owner during an earlier stage; left the post (or got removed) on `21.10.2026`.

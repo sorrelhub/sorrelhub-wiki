@@ -1,17 +1,17 @@
 # Logo Assets
 
-This folder stores public Sorrel Hub logo history used by the README timeline.
+This folder stores public Sorrel Hub logo history used by `brand.md` and `README.md`.
 
 ## Files
 
-- `01-original-2024.png` - first known Sorrel Hub logo.
-- `02-photoshop-spring-2025.webp` - spring 2025 Photoshop-era logo asset.
-- `03-english-revival-2025.png` - English-audience revival logo.
-- `nextgen-v1-early.png` - earliest NextGen era logo with gradient background.
-- `nextgen-icon-early.png` - early NextGen star icon design.
-- `nextgen-clean.png` - clean NextGen flat logo.
-- `current-v1.png` - first version of the current flat logo.
-- `current-v2.png` - second version of the current flat logo with background pattern.
-- `current-icon.png` - current minimalist star icon.
-- `current-logo-3d.png` - static 3D version of the current star logo.
-- `current-logo-3d-animated.gif` - animated 3D star logo (sparkle.gif).
+- `01-original-2024.png`: earliest Sorrel Hub server logo (2024).
+- `02-2025.webp`: spring 2025 intermediate logo.
+- `03-revival-2025.png`: revival logo & icon (27.08.2025).
+- `04-nextgen-1-2025.png`: first NextGen era logo & icon.
+- `05-nextgen-icon-1-2025.png`: first NextGen icon before the sparkle.
+- `06-nextgen-full-2026.png`: full flat NextGen logo.
+- `07-universal-logo-icon-2026.png`: minimalist sparkle icon.
+- `08-logo-1-2026.png`: current full logo (first variant).
+- `09-logo-2-2026.png`: current full logo (starry pattern variant).
+- `10-3d-logo-icon-2026.png`: static 3D green star icon.
+- `11-3d-anim-logo-icon-2026.gif`: animated 3D star GIF.
