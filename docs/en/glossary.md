@@ -28,6 +28,10 @@ Co-owner of the original Sorrel Hub. Did not create either the old or later Sorr
 
 Former Admin and "Manager" of Sorrel Hub (`SH`). Stepped down voluntarily, or got removed, on `21.10.2026`.
 
+## Simple ESP
+
+Winner's first public Roblox script, released on `03.11.2025`.
+
 ## WinWare / WW (RU: винвар, сВинВар, вв)
 
 Roblox/Luau line focused on HvH, visuals, and gameplay modules (RU nicknames: `винвар`, `вв`, and `сВинВар`, punning on `свин` "pig"). Under maintenance since `19.04.2026` 😬 (trying to pretend I haven't abandoned it).

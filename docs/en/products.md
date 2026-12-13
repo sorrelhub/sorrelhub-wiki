@@ -59,6 +59,10 @@ Universal Luau script for overriding and customizing Discord Rich Presence in Ro
 
 Discontinued (`10.02.2026`).
 
+## Simple ESP
+
+Winner's first public Roblox script (`03.11.2025`), a universal ESP script.
+
 ## Note
 
 `LoveyWare` (`Lovey0x`'s project) is not listed here because it is not a Sorrel Hub product.

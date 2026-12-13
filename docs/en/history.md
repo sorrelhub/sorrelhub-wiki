@@ -34,6 +34,10 @@ Sorrel Hub was rebuilt with an attempt to reach an English-speaking audience, se
 
 During this same period, the focus shifted toward Roblox scripting.
 
+### 03.11
+
+`Simple ESP` was released: Winner's first public Roblox script.
+
 ### 11.11
 
 Winner's Discord account, which anchored the Sorrel Hub server base, received a permanent ban, closing that base and triggering the next reboot.
