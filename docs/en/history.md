@@ -111,6 +111,10 @@ Sorrel Hub dropped the `NextGen` label and returned to plain `Sorrel Hub`, resta
 
 Forum discontinued.
 
+### 07-08~
+
+Private work was underway 24/7 on an unannounced secret project (details undisclosed 🤫).
+
 ### 19-23.08
 
 The first Sorrel Hub scripts (`SH:Script`) were published.
