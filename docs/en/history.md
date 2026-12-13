@@ -79,6 +79,12 @@ Facts:
 
 The first Sorrel Hub website launched with a focus on WinWare.
 
+On the same day, Lovey0x published `LoveyWare` for `Violence District` (as his own direction while part of Sorrel Hub).
+
+### 08.12
+
+`LoveyWare` received a new key system and expanded module set.
+
 ### 15.12
 
 Official domain `sorrelhub.xyz` went live.
@@ -86,6 +92,10 @@ Official domain `sorrelhub.xyz` went live.
 ### 17.12
 
 Roblox chat was blocked for users from Russia.
+
+### 18.12
+
+Lovey0x put `LoveyWare` on an indefinite update pause while focusing on bypassing or adapting to the Roblox chat block in Russia.
 
 ### 24.12
 
@@ -99,7 +109,9 @@ First anniversary of Sorrel Hub (`24.12.2024`).
 
 ### 01.01
 
-`WinWare Pre-Alpha Test` reopened for an indefinite period.
+`LoveyWare` resumed updates, dropping `Violence District` in favor of smaller or less guarded games.
+
+On the same day, `WinWare Pre-Alpha Test` reopened for an indefinite period.
 
 ### 05.01
 
