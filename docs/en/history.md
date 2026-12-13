@@ -18,8 +18,6 @@ Official founding date of Sorrel Hub.
 
 The original Sorrel Hub started as a Discord server for the Roblox game `Щавель обби` (Sorrel Obby) and future places, functioning as a game community hub before shifting toward web/dev tools later on.
 
-Little is known about the history of Sorrel Hub (`SH`) before `01.06.2025`, which is why the 2024 section is so sparse.
-
 ## 2025
 
 ### 01.06 00:00 Yekaterinburg (GMT+5)
