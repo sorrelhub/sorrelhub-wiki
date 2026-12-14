@@ -35,7 +35,7 @@ Intermediate variant.
 
 ![2025](../../assets/logo/02-2025.webp)
 
-#### 3. 27.08.25 Logo & Icon
+#### 3. 27.08.2025 Logo & Icon
 
 ![Revival](../../assets/logo/03-revival-2025.png)
 

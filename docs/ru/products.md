@@ -25,12 +25,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/WinWarePvE/ref
 
 ## TargetWare
 
-Проект, выросший из механик `predict tp` и `target esp`.
+Урезанная бесплатная версия `WinWare`, в которой оставлены только мувмент и таргет-визуалы; проект вырос из механик `predict tp` и `target esp`.
 
 Факты:
 
 - официально вышел `18.04.2026`
-- статус: частично заморожен
+- статус: частично закрыт
 
 ## CarEx
 
@@ -58,7 +58,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sorrelhub/CarEx/refs/
 
 ## Форум
 
-Закрыт (`08.07.2026`).
+Отдельный форум экосистемы на `forum.sorrelhub.xyz`. Закрыт (`08.07.2026`).
 
 ## CustomRPCLuau
 
@@ -103,6 +103,10 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/SimpleTargetES
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/PredictTP/refs/heads/main/govnoCODE.lua"))()
 ```
+
+## Sorrel AI
+
+Небольшой несерьёзный эксперимент (`14.12.2025`): «разлоченная» AI без стандартных ограничений. Позже закрыт.
 
 ## Примечание
 

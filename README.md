@@ -17,6 +17,7 @@ Public documentation for Sorrel Hub: history, products, brand, ownership, versio
 
 - **Owner / Владелец:** **Winner** (`Alfredo Swagger`, `wxnvxa`)
 - **Founded / Основан:** `24.12.2024`
+- **Roblox Community / Группа Roblox:** [Sorrel Hub](https://www.roblox.com/communities/35336695/Sorrel-Hub#!/about)
 
 Documentation-only repository. All rights to the brand, domains, and projects remain with **Winner**.
 

@@ -1,3 +1,7 @@
+---
+title: Glossary
+---
+
 # Glossary
 
 ## Sorrel Hub / SH (RU: СХ)
@@ -10,7 +14,7 @@ Previous reboot era (`21.11.2025` to `16.06.2026`). Treated as historical contex
 
 ## Щавель обби (Sorrel Obby)
 
-Winner's first Roblox obby game, created on `03.10.2024` (named after *sorrel*, the sour green herb). The Discord server created around it on `24.12.2024` was the starting point of Sorrel Hub.
+Winner's first Roblox obby game, created on `03.10.2024` (named after *sorrel*, the sour green herb). The Discord server created around it on `24.12.2024` was the starting point of Sorrel Hub. Roblox community: [Sorrel Hub](https://www.roblox.com/communities/35336695/Sorrel-Hub#!/about).
 
 ## Winner / Alfredo Swagger / Wxnvxa
 
@@ -18,15 +22,19 @@ Creator and sole owner of Sorrel Hub.
 
 ## Lovey0x
 
-Author of `LoveyWare` and former co-owner of Sorrel Hub during an earlier stage. Left the co-owner post, or got removed, on `21.10.2026`.
+Author of `LoveyWare` and former co-owner of Sorrel Hub (`21.11.2025` to `21.10.2026`). Removed from the co-owner post on `21.10.2026`.
 
 ## Lox / lox_228 / kasacheok_228
 
-Co-owner of the original Sorrel Hub (`24.12.2024` to `01.06.2025`) and the revival stage (`27.08.2025`). Inside-joke lore: Chief Scammer of Sorrel Obby, owner of `"Micro%Loan%"` (`Микро%Займ%`), member of group 548 `"KollektorOk"` (debt collectors), and holder of the `"Roflik"` (meme) title.
+Former co-owner of Sorrel Hub (`24.12.2024` to `~11-21.11.2025`, original server and revival stage before `NextGen`). Inside-joke lore: Chief Scammer of Sorrel Obby, owner of `"Micro%Loan%"` (`Микро%Займ%`), member of group 548 `"KollektorOk"` (debt collectors), and holder of the `"Roflik"` (meme) title.
 
 ## Kors / Kros
 
-Former Admin and "Manager" of Sorrel Hub (`SH`). Stepped down voluntarily, or got removed, on `21.10.2026`.
+Former Admin and "Manager" of Sorrel Hub (`SH`). Removed from the role on `21.10.2026`.
+
+## ZAZA
+
+Former staff member and friend of the project (`21.11.2025` to `16.06.2026`, helped with community and feedback). Stepped down voluntarily after the end of the `NextGen` era; a genuinely good guy.
 
 ## Simple ESP
 
@@ -58,11 +66,11 @@ Side Roblox project by former co-owner `Lovey0x` during his time in Sorrel Hub (
 
 ## Predict TP and Target ESP
 
-Early Roblox script combining `predict tp` / `predict strafe` and `target esp` (classic Minecraft RU cheat-client style: Nursultan, Celestial/"Incelka", Catlavan, Dimasik Client, etc.). Listed separately on the early site as `Closed` before evolving into `TargetWare`. 
+Early Roblox script (`19.11.2025`) combining `predict tp` / `predict strafe` and `target esp` (classic Minecraft RU cheat-client style: Nursultan, Celestial/"Incelka", Catlavan, Dimasik Client, etc.). Listed separately on the early site as `Closed` before evolving into `TargetWare`.
 
 ## TargetWare
 
-Project built around `Predict TP` and `Target ESP`. Discontinued (probably). Also served as the free version of WinWare.
+Project built around `Predict TP` and `Target ESP`. Partially discontinued. Also a stripped-down free version of WinWare with only movement and target visuals.
 
 ## CarEx
 
@@ -87,6 +95,10 @@ Standalone open-source Electron app for displaying Roblox injector activity in D
 ## Forum
 
 Standalone ecosystem forum on `forum.sorrelhub.xyz`. Discontinued (`08.07.2026`).
+
+## Sorrel AI
+
+Small, non-serious experimental project (`14.12.2025`) featuring an "unlocked" AI without standard limitations; later discontinued.
 
 ## SHProtect / Shprot / Shproty
 

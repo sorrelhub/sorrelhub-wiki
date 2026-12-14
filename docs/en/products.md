@@ -25,7 +25,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/WinWarePvE/ref
 
 ## TargetWare
 
-Roblox project built around `predict tp` and `target esp`.
+Stripped-down free version of `WinWare` containing only movement and target visuals, built out of `predict tp` and `target esp`.
 
 Facts:
 
@@ -58,7 +58,7 @@ Source repository: [`sorrelhub/shprotect-ac`](https://github.com/sorrelhub/shpro
 
 ## Forum
 
-Discontinued (`08.07.2026`).
+Standalone ecosystem forum on `forum.sorrelhub.xyz`. Discontinued (`08.07.2026`).
 
 ## CustomRPCLuau
 
@@ -103,6 +103,10 @@ Early Roblox project (`19.11.2025`) combining [`wxnvxa/PredictTP`](https://githu
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/PredictTP/refs/heads/main/govnoCODE.lua"))()
 ```
+
+## Sorrel AI
+
+Small, non-serious experiment (`14.12.2025`): an "unlocked" AI without standard limitations. Later discontinued.
 
 ## Note
 

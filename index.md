@@ -4,7 +4,9 @@ title: Sorrel Hub Wiki
 
 # Sorrel Hub Wiki
 
-Public documentation for Sorrel Hub.
+Публичная документация Sorrel Hub. / Public documentation for Sorrel Hub.
+
+Группа в Roblox / Roblox community: [Sorrel Hub](https://www.roblox.com/communities/35336695/Sorrel-Hub#!/about).
 
 ## Русский
 

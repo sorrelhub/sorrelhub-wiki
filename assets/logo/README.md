@@ -1,17 +1,17 @@
-# Logo Assets
+# Ассеты логотипов
 
-This folder stores public Sorrel Hub logo history used by `brand.md` and `README.md`.
+Здесь хранится визуальная история логотипов Sorrel Hub для `brand.md` и `README.md`.
 
-## Files
+## Файлы
 
-- `01-original-2024.png`: earliest Sorrel Hub server logo (2024).
-- `02-2025.webp`: spring 2025 intermediate logo.
-- `03-revival-2025.png`: revival logo & icon (27.08.2025).
-- `04-nextgen-1-2025.png`: first NextGen era logo & icon.
-- `05-nextgen-icon-1-2025.png`: first NextGen icon before the sparkle.
-- `06-nextgen-full-2026.png`: full flat NextGen logo.
-- `07-universal-logo-icon-2026.png`: minimalist sparkle icon.
-- `08-logo-1-2026.png`: current full logo (first variant).
-- `09-logo-2-2026.png`: current full logo (starry pattern variant).
-- `10-3d-logo-icon-2026.png`: static 3D green star icon.
-- `11-3d-anim-logo-icon-2026.gif`: animated 3D star GIF.
+- `01-original-2024.png`: Самая первая версия логотипа (2024)
+- `02-2025.webp`: Весна 2025
+- `03-revival-2025.png`: 27.08.2025 Лого & Иконка
+- `04-nextgen-1-2025.png`: Первый логотип и иконка NextGen
+- `05-nextgen-icon-1-2025.png`: Первая иконка NextGen
+- `06-nextgen-full-2026.png`: Полный логотип NextGen
+- `07-universal-logo-icon-2026.png`: Текущая иконка / лого (Конец NextGen / Настоящее время)
+- `08-logo-1-2026.png`: Текущее полное лого
+- `09-logo-2-2026.png`: Второй вариант текущего полного лого
+- `10-3d-logo-icon-2026.png`: Текущий 3D-логотип (статичный)
+- `11-3d-anim-logo-icon-2026.gif`: Текущий 3D-логотип (анимированный)

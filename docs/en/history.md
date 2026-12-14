@@ -28,9 +28,7 @@ Before deletion, Lox / `lox_228` served as co-owner of the old server during the
 
 ### 27.08
 
-Sorrel Hub was rebuilt with an attempt to reach an English-speaking audience, serving as the early foundation for the NextGen era; Lox (`lox_228`) also served as co-owner during the revival stage.
-
-During this same period, the focus shifted toward Roblox scripting.
+Revival reboot of the Sorrel Hub server (an informal v2 without an official suffix). Rather than focusing strictly on an English-speaking audience or only cheat scripts, this stage focused on Roblox games and updates for `Щавель обби` (Sorrel Obby, such as `V 0.2 Big Update` on `04.09` and `V 0.2.1` on `19.09`); Lox (`lox_228`) also served as co-owner during the revival stage.
 
 ### 11.09
 
@@ -56,7 +54,7 @@ Winner's Discord account, which anchored the Sorrel Hub server base, received a 
 
 ### 21.11
 
-Start of the `Sorrel Hub: NextGen` reboot era (`NSW x SH` served briefly as a transition name).
+Start of the `Sorrel Hub: NextGen` reboot era (`NSW x SH` served briefly as a transition name). `Lovey0x` became co-owner, and ZAZA joined the staff at the start of the era.
 
 ### 22.11
 
@@ -82,6 +80,10 @@ On the same day, Lovey0x published `LoveyWare` for `Violence District` (as his o
 ### 08.12
 
 `LoveyWare` received a new key system and expanded module set.
+
+### 14.12
+
+`Sorrel AI` beta launched: a small, non-serious experiment with an "unlocked" AI without standard limitations.
 
 ### 15.12
 
@@ -135,6 +137,8 @@ Traditional Sorrel Hub deletion event: a new Russian server was created and dele
 
 Sorrel Hub dropped the `NextGen` label and returned to plain `Sorrel Hub`, restarting Discord servers, website updates, and version numbering separately from the old NextGen line.
 
+Following the end of the NextGen era, staff member ZAZA stepped down voluntarily.
+
 ### 02.07
 
 `CarEx` / `Car Exploit` was created.
@@ -167,7 +171,7 @@ Created `CustomRPCLuau`: a universal Discord RPC script for Roblox via `Bloxstra
 
 Public `Sorrel Hub` operations officially closed. Ownership of the brand, repositories, and all associated work stays solely with Winner.
 
-Lovey0x and Kors left `S.H.I.T.` (`Sorrel Hub Internal Team`) voluntarily or were removed.
+Lovey0x and Kors were removed from their roles and `S.H.I.T.` (`Sorrel Hub Internal Team`).
 
 ### 24.12
 
