@@ -8,16 +8,28 @@ title: Продукты
 
 ## WinWare
 
-Направление под Roblox на Luau с акцентом на HvH, визуалы и игровые модули. Старт линейки `31.12.2025` (`WinWare Pre-Alpha Test`); основной продукт так и не вышел.
+- **Разработка**: технические работы с 19.04.2026
+- **Исходники**: закрытые
+- **Релиз**: основная версия не вышла
+
+Направление под Roblox на Luau с акцентом на HvH, визуалы и игровые модули.
 
 Основные этапы:
 
+- `24.11.2025`: анонс первого сайта Sorrel Hub с упоминанием `WinWare`.
 - `WinWare Pre-Alpha Test`: анонсирован `31.12.2025` и повторно открыт `01.01.2026`.
-- С `19.04.2026`: переведён на тех. работы.
+
+<img src="../../assets/products/winware-circles.png" width="96" alt="WinWare icon"> <img src="../../assets/products/winware-circles-bw.png" width="96" alt="WinWare monochrome icon"> <img src="../../assets/products/winware-w.png" width="96" alt="WinWare W icon"> <img src="../../assets/products/winware-ww-lightning.png" width="160" alt="WW logo lightning"> <img src="../../assets/products/winware-ww-glow.jpg" width="160" alt="WW logo glow">
+
+<img src="../../assets/products/winware-banner.png" width="320" alt="WinWare banner">
 
 ## WinWare:PVE
 
-Отдельный закрытый проект (`23.11.2025`), не связанный с основным `WinWare`: фарм-скрипт под `Build A Boat For Treasure` на `Luna UI` со старой системой ключей (старый ключ: `burbok`). Репо: [`wxnvxa/WinWarePvE`](https://github.com/wxnvxa/WinWarePvE).
+- **Разработка**: проект закрыт
+- **Исходники**: закрытые
+- **Релиз**: 23.11.2025
+
+Проект создан `23.11.2025` отдельно от основного `WinWare`. Это фарм-скрипт под `Build A Boat For Treasure` на `Luna UI` со старой системой ключей (старый ключ: `burbok`). Репо: [`wxnvxa/WinWarePvE`](https://github.com/wxnvxa/WinWarePvE).
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/WinWarePvE/refs/heads/main/Source.lua"))()
@@ -25,14 +37,19 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/WinWarePvE/ref
 
 ## TargetWare
 
+- **Разработка**: проект частично закрыт
+- **Исходники**: закрытые
+- **Релиз**: 18.04.2026
+
 Урезанная бесплатная версия `WinWare`, в которой оставлены только мувмент и таргет-визуалы; проект вырос из механик `predict tp` и `target esp`.
 
-Факты:
-
-- официально вышел `18.04.2026`
-- статус: частично закрыт
+<img src="../../assets/products/targetware-preview.jpg" width="380" alt="TargetWare">
 
 ## CarEx
+
+- **Разработка**: нет данных
+- **Исходники**: опубликованы
+- **Релиз**: 02.07.2026
 
 Бесплатный (keyless) Roblox vehicle-скрипт ([`sorrelhub/CarEx`](https://github.com/sorrelhub/CarEx)), созданный `02.07.2026`. Есть универсальный билд и сборка под `Car Crash Simulator V3` (`Speed`, `Car Fly`, `Air Control`, прыжки/отскок и ноклип).
 
@@ -40,15 +57,39 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/WinWarePvE/ref
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sorrelhub/CarEx/refs/heads/main/main.lua"))()
 ```
 
+<img src="../../assets/products/carex-logo.jpg" width="150" alt="CarEx">
+
 ## SH:Script
+
+- **Разработка**: нет данных
+- **Исходники**: закрытые
+- **Релиз**: 11.08.2026 (Power Your City)
 
 Линейка скриптов от Sorrel Hub для Roblox (в основном PvE и похожие) под конкретные плейсы; первый скрипт (`Power Your City`) вышел `11.08.2026`.
 
 ## Sorreal / Sorreal Tunnel
 
+- **Разработка**: нет данных
+- **Исходники**: нет данных
+- **Релиз**: 04.08.2026 (для внутреннего использования)
+
 Временное название для релей-туннеля по типу ngrok (`04.08.2026`, `sorreal.online`), а также один из лозунгов Sorrel Hub. Проект сделан для своих (в будущем, возможно, выйдет в паблик).
 
+## SHProtect
+
+- **Разработка**: нет данных
+- **Исходники**: закрытые
+- **Релиз**: приватный (только для СХ и его продуктов)
+
+Приватный слой защиты скриптов и программ исключительно для Sorrel Hub и его продуктов, а также VPN-направление и отдельный серверный античит `SHProtect AntiCheat`.
+
+<img src="../../assets/products/shprotect-logo.jpg" width="150" alt="SHProtect">
+
 ## SHProtect AntiCheat
+
+- **Разработка**: нет данных
+- **Исходники**: опубликованы
+- **Релиз**: 03.08.2026
 
 Серверный Roblox-античит (`03.08.2026`, под лицензией `Sorrel Hub Source License 1.0`) для защиты плейсов от эксплойтов движения.
 
@@ -58,11 +99,19 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sorrelhub/CarEx/refs/
 
 ## Форум
 
+- **Разработка**: форум закрыт 08.07.2026
+- **Исходники**: нет данных
+- **Релиз**: нет данных
+
 Отдельный форум экосистемы на `forum.sorrelhub.xyz`. Закрыт (`08.07.2026`).
 
 ## CustomRPCLuau
 
-Универсальный Luau-скрипт для кастомного Discord Rich Presence в Roblox через `Bloxstrap` ([`sorrelhub/CustomRPCLuau`](https://github.com/sorrelhub/CustomRPCLuau)), вышедший `23-24.08.2026`.
+- **Разработка**: нет данных
+- **Исходники**: опубликованы
+- **Релиз**: 23.08.2026 - 24.08.2026
+
+Универсальный Luau-скрипт для кастомного Discord Rich Presence в Roblox через `Bloxstrap` ([`sorrelhub/CustomRPCLuau`](https://github.com/sorrelhub/CustomRPCLuau)), вышедший `23.08.2026 - 24.08.2026`.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sorrelhub/CustomRPCLuau/main/main.luau"))()
@@ -70,9 +119,17 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sorrelhub/CustomRPCLu
 
 ## ExploitRPC
 
+- **Разработка**: проект закрыт
+- **Исходники**: опубликованы
+- **Релиз**: 10.02.2026
+
 Открытое Electron-приложение для отображения активности Roblox-инжекторов в Discord Rich Presence (`10.02.2026`; позже проект закрыт). Репо: [`sorrelhub/ExploitRPC`](https://github.com/sorrelhub/ExploitRPC).
 
 ## Simple ESP
+
+- **Разработка**: нет данных
+- **Исходники**: опубликованы
+- **Релиз**: 03.11.2025
 
 Самый первый публичный Roblox-скрипт от Winner (`03.11.2025`), универсальный ESP. Репо: [`wxnvxa/Simple-ESP`](https://github.com/wxnvxa/Simple-ESP).
 
@@ -82,6 +139,10 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/Simple-ESP/ref
 
 ## AnimatronicESP
 
+- **Разработка**: нет данных
+- **Исходники**: опубликованы
+- **Релиз**: 22.11.2025
+
 Открытый микро-скрипт для Roblox (`22.11.2025`) для подсветки моделей аниматроников. Репо: [`wxnvxa/AnimatronicESP`](https://github.com/wxnvxa/AnimatronicESP).
 
 ```lua
@@ -89,6 +150,10 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/AnimatronicESP
 ```
 
 ## SimpleTargetESP
+
+- **Разработка**: нет данных
+- **Исходники**: опубликованы
+- **Релиз**: 18.11.2025
 
 Открытый Target ESP (`18.11.2025`), ставший предшественником `Predict TP and Target ESP` и `TargetWare`. Репо: [`wxnvxa/SimpleTargetESP`](https://github.com/wxnvxa/SimpleTargetESP).
 
@@ -98,6 +163,10 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/SimpleTargetES
 
 ## Predict TP and Target ESP
 
+- **Разработка**: перерос в TargetWare
+- **Исходники**: опубликованы
+- **Релиз**: 19.11.2025 (PredictTP)
+
 Ранний Roblox-проект (`19.11.2025`), объединивший [`wxnvxa/PredictTP`](https://github.com/wxnvxa/PredictTP) и [`wxnvxa/SimpleTargetESP`](https://github.com/wxnvxa/SimpleTargetESP); позже перерос в `TargetWare`.
 
 ```lua
@@ -105,6 +174,10 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/wxnvxa/PredictTP/refs
 ```
 
 ## Sorrel AI
+
+- **Разработка**: проект закрыт
+- **Исходники**: нет данных
+- **Релиз**: 14.12.2025 (бета)
 
 Небольшой несерьёзный эксперимент (`14.12.2025`): «разлоченная» AI без стандартных ограничений. Позже закрыт.
 

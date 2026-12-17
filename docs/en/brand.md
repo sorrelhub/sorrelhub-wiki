@@ -29,6 +29,12 @@ Earliest logo from the project's origins.
 
 ![Original Logo](../../assets/logo/01-original-2024.png)
 
+#### 1.5. Photoshop recreation attempt (Early 2025)
+
+Attempt to recreate the original logo (originally made in After Effects) in Photoshop, before the B&W variant.
+
+![PS Remake](../../assets/logo/01b-ps-remake-early-2025.png)
+
 #### 2. Spring 2025
 
 Intermediate variant.
@@ -39,11 +45,11 @@ Intermediate variant.
 
 ![Revival](../../assets/logo/03-revival-2025.png)
 
-#### 4. First NextGen logo & icon
+#### 4. First NextGen logo
 
 ![NextGen Logo](../../assets/logo/04-nextgen-1-2025.png)
 
-#### 5. First NextGen icon
+#### 5. First standalone NextGen icon
 
 First icon iteration before the four-pointed sparkle.
 
@@ -84,6 +90,38 @@ Variant with the starry pattern background (used interchangeably with the first 
 Animated GIF version of the spinning 3D star with a sparkle effect.
 
 ![3D Anim](../../assets/logo/11-3d-anim-logo-icon-2026.gif)
+
+#### 12. Thermal version (~1 month before closure)
+
+Black-and-white thermal variant of the logo that appeared roughly a month before the closure, marking a gradual shift away from color into cold monochrome.
+
+![Thermal 1](../../assets/logo/12-thermal-1-2026.jpg)
+
+![Thermal 2](../../assets/logo/13-thermal-2-2026.jpg)
+
+### Holiday & Side Variants
+
+Almost all holiday `S` icons were made just minutes before or right on the day of the holiday.
+
+#### Holiday `S` Icons (2026)
+
+Valentine's Day (`14.02.2026`):
+
+![Valentines Icon](../../assets/logo/special-valentines-2026.png)
+
+Defender of the Fatherland Day (`23.02.2026`):
+
+![Defender Day Icon](../../assets/logo/special-defender-day-2026.png)
+
+Victory Day (`09.05.2026`):
+
+![Victory Day Icon](../../assets/logo/special-victory-day-2026.png)
+
+#### Side & Joke Variants
+
+`ыщккуд рги` (`Sorrel Hub` typed on a Russian keyboard layout):
+
+![Layout Meme](../../assets/logo/special-layout-meme.jpg)
 
 ## Positioning
 

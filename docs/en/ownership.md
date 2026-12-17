@@ -4,29 +4,25 @@ title: Ownership
 
 # Ownership
 
-Sorrel Hub is owned solely by **Winner** (also known as `Alfredo Swagger`, `wxnvxa`).
+**Winner** (`Alfredo Swagger`, `wxnvxa`) founded Sorrel Hub. After the public closure on `21.10.2026`, he remains the sole owner of the brand, domains, repositories and project work. Winner decides whether to relaunch Sorrel Hub.
 
-All decisions regarding the project, branding, domains, infrastructure, and associated works belong exclusively to the owner.
+## Ownership timeline
 
-## Historical Co-Owners & Staff
+| Period | Owner | Co-owner |
+| --- | --- | --- |
+| Original server, 24.12.2024 - 01.06.2025 | Winner | Lox |
+| Revival from 27.08.2025 | Winner | Lox |
+| NextGen, 21.11.2025 - 16.06.2026 | Winner | Lovey0x |
+| After the reset, 16.06.2026 - 21.10.2026 | Winner | Lovey0x |
+| After the closure on 21.10.2026 | Winner | None |
 
-- **Lovey0x (`Lovey0x81nary`):** former co-owner of Sorrel Hub (`21.11.2025` to `21.10.2026`). Removed from the co-owner post and `S.H.I.T.` (`Sorrel Hub Internal Team`) on `21.10.2026`.
-- **Lox (`lox_228`, `kasacheok_228`):** former co-owner during the pre-NextGen era (`24.12.2024` to `~11-21.11.2025`, original server and revival stage). No longer a co-owner.
-- **Kors (`Kros`):** former Admin and "Manager" of Sorrel Hub. Removed from the role and `S.H.I.T.` (`Sorrel Hub Internal Team`) on `21.10.2026`.
-- **ZAZA:** former staff member and friend of the project (`21.11.2025` to `16.06.2026`, helped with community and feedback). Stepped down voluntarily after the end of the `NextGen` era.
+Lox (`lox_228`, `kasacheok_228`) ceased to be co-owner sometime between `11.11.2025` and `21.11.2025`.
 
-## What Ownership Means
+## Team changes
 
-Ownership grants final authority over what Sorrel Hub is, what belongs in the ecosystem, how the brand is presented, and how domains and infrastructure operate. This covers websites, repositories, APIs, product names, visual identity, public statements, and any future reopenings or transfers.
+- **ZAZA** helped with the community and feedback during NextGen (`21.11.2025` - `16.06.2026`). He left voluntarily after the era ended.
+- **Lovey0x** (`Lovey0x81nary`, co-owner) and **Kors** (`Kros`, administrator and "manager") were removed from their posts on `21.10.2026` and ended their participation in `S.H.I.T.` (`Sorrel Hub Internal Team`).
 
-Contributors can still write code, test features, design assets, or document history. Those contributions do not transfer ownership or decision rights.
+## Brand and licenses
 
-## Decision Model
-
-Sorrel Hub is not governed by a public vote, a community council, or contributor consensus. Community feedback can inform decisions, while final control stays with Winner.
-
-## Ecosystem Control & Closure Notice
-
-The same ownership model applies across all Sorrel Hub domains, websites, public documentation, repositories, scripts, and services in the ecosystem (including `WinWare`, `TargetWare`, `CarEx`, `SH:Script`, `SHProtect` / `SHProtect AntiCheat`, `CustomRPCLuau`, `Sorreal Tunnel`, `ExploitRPC`, and every other project in the glossary and repositories).
-
-Although public Sorrel Hub services closed on `21.10.2026`, closing the project does not release, transfer, or forfeit the Sorrel Hub name, brand, or associated works.
+Check each repository's license for the terms of code use. For example, [SHProtect AntiCheat](https://github.com/sorrelhub/shprotect-ac) uses the `Sorrel Hub Source License 1.0`. Publishing code does not by itself transfer ownership of the Sorrel Hub brand.

@@ -28,7 +28,11 @@ Before deletion, Lox / `lox_228` served as co-owner of the old server during the
 
 ### 27.08
 
-Revival reboot of the Sorrel Hub server (an informal v2 without an official suffix). Rather than focusing strictly on an English-speaking audience or only cheat scripts, this stage focused on Roblox games and updates for `Щавель обби` (Sorrel Obby, such as `V 0.2 Big Update` on `04.09` and `V 0.2.1` on `19.09`); Lox (`lox_228`) also served as co-owner during the revival stage.
+Revival reboot of the Sorrel Hub server (an informal v2 without an official suffix). Rather than focusing strictly on an English-speaking audience or only cheat scripts, this stage focused on Roblox games and updates for `Щавель обби` (Sorrel Obby, such as `V 0.2 Big Update` on `04.09.2025` and `V 0.2.1` on `19.09.2025`); Lox (`lox_228`) also served as co-owner during the revival stage.
+
+Meme "conference" poster from the revival stage:
+
+![](../../assets/history/revival-conference-2025.jpg)
 
 ### 11.09
 
@@ -42,7 +46,7 @@ Revival reboot of the Sorrel Hub server (an informal v2 without an official suff
 
 ### 11.11
 
-Winner's Discord account, which anchored the Sorrel Hub server base, received a permanent ban, closing that base and triggering the next reboot.
+Winner's Discord account, which anchored the Sorrel Hub server base, received a permanent ban, closing the revival-stage server around the same day and triggering the next reboot.
 
 ### 18.11
 
@@ -50,7 +54,7 @@ Winner's Discord account, which anchored the Sorrel Hub server base, received a 
 
 ### 19.11
 
-`PredictTP` was released: an early movement/teleport prediction script that, together with `SimpleTargetESP`, formed the basis for `Predict TP and Target ESP` and `TargetWare`.
+`PredictTP` was released. The project `Predict TP and Target ESP` combined it with `SimpleTargetESP`, released on `18.11.2025`. This work later grew into `TargetWare`.
 
 ### 21.11
 
@@ -73,7 +77,7 @@ Facts:
 
 ### 24.11
 
-The first Sorrel Hub website launched with a focus on WinWare.
+Sorrel Hub announced its first website, focused on `WinWare`. The site also used the name `WinningWare`.
 
 On the same day, Lovey0x published `LoveyWare` for `Violence District` (as his own direction while part of Sorrel Hub).
 
@@ -117,9 +121,21 @@ On the same day, `WinWare Pre-Alpha Test` reopened for an indefinite period.
 
 `sorrelhub.xyz` moved to v2 with a redesign, recode, and updated site architecture.
 
+### ~22.01
+
+`Vomitron` (`Sorrel Hub Defender`) appeared: an early name for the protection line, later rebranded into `SHProtect`.
+
+![](../../assets/history/vomitron-2026.png)
+
 ### 10.02
 
 `ExploitRPC` was released: an open-source Electron app for displaying Roblox injector activity in Discord Rich Presence.
+
+### Spring~
+
+Archived look of `sorrelhub.xyz` from spring 2026.
+
+![](../../assets/history/site-spring-2026.png)
 
 ### 18.04
 
@@ -135,7 +151,7 @@ Traditional Sorrel Hub deletion event: a new Russian server was created and dele
 
 ### 16.06 16:00 Yekaterinburg (GMT+5)
 
-Sorrel Hub dropped the `NextGen` label and returned to plain `Sorrel Hub`, restarting Discord servers, website updates, and version numbering separately from the old NextGen line.
+Sorrel Hub dropped the `NextGen` label and returned to plain `Sorrel Hub`, restarting Discord servers, website updates, and version numbering separately from the old NextGen line (the archived `NextGen` server remains accessible: [discord.gg/CQYycadt6z](https://discord.gg/CQYycadt6z)).
 
 Following the end of the NextGen era, staff member ZAZA stepped down voluntarily.
 
@@ -161,7 +177,7 @@ Created `Sorreal Tunnel`: an ngrok-style relay tunnel for internal use.
 
 ### 11.08
 
-The first Sorrel Hub script (`SH:Script`, for `Power Your City`) was released.
+The first script in the `SH:Script` series was released for `Power Your City`.
 
 ### 23-24.08
 
@@ -169,9 +185,9 @@ Created `CustomRPCLuau`: a universal Discord RPC script for Roblox via `Bloxstra
 
 ### 21.10
 
-Public `Sorrel Hub` operations officially closed. Ownership of the brand, repositories, and all associated work stays solely with Winner.
+Public `Sorrel Hub` operations officially closed (some servers remained online as archives). Ownership of the brand, repositories, and all associated work stays solely with Winner.
 
-Lovey0x and Kors were removed from their roles and `S.H.I.T.` (`Sorrel Hub Internal Team`).
+Lovey0x and Kors were removed from their posts and ended their participation in `S.H.I.T.` (`Sorrel Hub Internal Team`).
 
 ### 24.12
 

@@ -4,19 +4,21 @@ title: Glossary
 
 # Glossary
 
+> This glossary includes Sorrel Hub community memes and inside jokes.
+
 ## Sorrel Hub / SH (RU: СХ)
 
 Main brand and project ecosystem founded by Winner (`24.12.2024` to `21.10.2026`).
 
 ## Sorrel Hub: NextGen
 
-Previous reboot era (`21.11.2025` to `16.06.2026`). Treated as historical context after the `16.06.2026` reset.
+Previous reboot era (`21.11.2025` to `16.06.2026`). Treated as historical context after the `16.06.2026` reset. Archived Discord server from this era: [discord.gg/CQYycadt6z](https://discord.gg/CQYycadt6z).
 
 ## Щавель обби (Sorrel Obby)
 
 Winner's first Roblox obby game, created on `03.10.2024` (named after *sorrel*, the sour green herb). The Discord server created around it on `24.12.2024` was the starting point of Sorrel Hub. Roblox community: [Sorrel Hub](https://www.roblox.com/communities/35336695/Sorrel-Hub#!/about).
 
-## Winner / Alfredo Swagger / Wxnvxa
+## Winner / Alfredo Swagger / wxnvxa
 
 Creator and sole owner of Sorrel Hub.
 
@@ -26,7 +28,7 @@ Author of `LoveyWare` and former co-owner of Sorrel Hub (`21.11.2025` to `21.10.
 
 ## Lox / lox_228 / kasacheok_228
 
-Former co-owner of Sorrel Hub (`24.12.2024` to `~11-21.11.2025`, original server and revival stage before `NextGen`). Inside-joke lore: Chief Scammer of Sorrel Obby, owner of `"Micro%Loan%"` (`Микро%Займ%`), member of group 548 `"KollektorOk"` (debt collectors), and holder of the `"Roflik"` (meme) title.
+Former co-owner of Sorrel Hub (from `24.12.2024` until sometime between `11.11.2025` and `21.11.2025`, original server and revival stage before `NextGen`). Inside-joke lore: Chief Scammer of Sorrel Obby, owner of `"Micro%Loan%"` (`Микро%Займ%`), member of group 548 `"KollektorOk"` (debt collectors), and holder of the `"Roflik"` (meme) title.
 
 ## Kors / Kros
 
@@ -54,7 +56,7 @@ Roblox/Luau line focused on HvH, visuals, and gameplay modules (RU nicknames: `�
 
 ## WinningWare
 
-Early alternate spelling of `WinWare` used around the launch of the first website (`24.11.2025`).
+Early alternate spelling of `WinWare` used when the first website was announced (`24.11.2025`).
 
 ## WinWare:PVE
 
@@ -62,7 +64,7 @@ Separate early project (`23.11.2025`), unrelated to the main `WinWare`: a farmin
 
 ## LoveyWare
 
-Side Roblox project by former co-owner `Lovey0x` during his time in Sorrel Hub (`24.11.2025` to early `2026`); not a Sorrel Hub product.
+Side Roblox project by former co-owner `Lovey0x` during his time in Sorrel Hub (`24.11.2025` to at least `01.01.2026`); not a Sorrel Hub product.
 
 ## Predict TP and Target ESP
 
@@ -100,13 +102,13 @@ Standalone ecosystem forum on `forum.sorrelhub.xyz`. Discontinued (`08.07.2026`)
 
 Small, non-serious experimental project (`14.12.2025`) featuring an "unlocked" AI without standard limitations; later discontinued.
 
+## Vomitron
+
+Early name of the protection line (`Sorrel Hub Defender`, `~22.01.2026`), later rebranded into `SHProtect`.
+
 ## SHProtect / Shprot / Shproty
 
-Sorrel Hub's shield layer. Covers script and app protection against cracking and dumping, a VPN line, and a standalone server-first Roblox anti-cheat (`sorrelhub/shprotect-ac`). Funny coincidence with Russian **`шпроты`** (*sprats*): `Sorrel Hub Protect` -> `SHProtect` -> `SHProt`.
-
-## Loader
-
-Backend mechanism for verifying access (keys, subscriptions, HWID) and delivering code to clients together with `SHProtect`.
+Sorrel Hub's shield layer. Private protection layer for scripts and apps exclusively for SH and its products, a VPN line, and a standalone server-first Roblox anti-cheat (`sorrelhub/shprotect-ac`). Funny coincidence with Russian **`шпроты`** (*sprats*): `Sorrel Hub Protect` -> `SHProtect` -> `SHProt`.
 
 ## NSW
 

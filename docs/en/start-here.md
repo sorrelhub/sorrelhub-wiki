@@ -14,6 +14,7 @@ Sorrel Hub is an independent developer ecosystem founded and owned by **Winner**
 - `CarEx`: free (keyless) Roblox vehicle script (`sorrelhub/CarEx`).
 - `SH:Script`: game-specific Roblox scripts (mostly PvE and similar).
 - `Sorreal / Sorreal Tunnel`: slogan and temporary name for an ngrok-style relay tunnel (`sorreal.online`).
+- `SHProtect`: private script and software protection layer exclusively for SH and its products, plus the VPN line.
 - `SHProtect AntiCheat`: server-first Roblox anti-cheat (`sorrelhub/shprotect-ac`).
 - `CustomRPCLuau`: universal Discord RPC script for Roblox via `Bloxstrap` (`sorrelhub/CustomRPCLuau`).
 - `Forum`: discontinued (`08.07.2026`).
@@ -39,7 +40,7 @@ Sorrel Hub evolved across server reboots, branding updates, and standalone relea
 ## Ownership Across Eras
 
 - **Winner** (`Alfredo Swagger`, `wxnvxa`): founder and sole current owner of Sorrel Hub.
-- **Lox** (`lox_228`, `kasacheok_228`): former co-owner of the original server and revival stage before `NextGen` (`24.12.2024` to `~11-21.11.2025`).
+- **Lox** (`lox_228`, `kasacheok_228`): former co-owner of the original server and revival stage before `NextGen` (from `24.12.2024` until sometime between `11.11.2025` and `21.11.2025`).
 - **Lovey0x**: former co-owner (`21.11.2025` to `21.10.2026`); removed from the post on `21.10.2026`.
 - **Kors** (`Kros`): former Admin and "Manager" of Sorrel Hub; removed from the role on `21.10.2026`.
 - **ZAZA**: former staff member during the `NextGen` era (`21.11.2025` to `16.06.2026`); stepped down voluntarily after it ended.
