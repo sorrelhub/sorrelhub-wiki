@@ -43,4 +43,4 @@ Sorrel Hub evolved across server reboots, branding updates, and standalone relea
 - **Lox** (`lox_228`, `kasacheok_228`): former co-owner of the original server and revival stage before `NextGen` (from `24.12.2024` until sometime between `11.11.2025` and `21.11.2025`).
 - **Lovey0x**: former co-owner (`21.11.2025` to `21.10.2026`); removed from the post on `21.10.2026`.
 - **Kors** (`Kros`): former Admin and "Manager" of Sorrel Hub; removed from the role on `21.10.2026`.
-- **ZAZA**: former staff member during the `NextGen` era (`21.11.2025` to `16.06.2026`); stepped down voluntarily after it ended.
+- **ZAZA**: former staff member during the `NextGen` era (joined the server on `23.11.2025`, became staff roughly in late November or December 2025 until `16.06.2026`); stepped down voluntarily after it ended.

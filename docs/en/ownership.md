@@ -20,7 +20,7 @@ Lox (`lox_228`, `kasacheok_228`) ceased to be co-owner sometime between `11.11.2
 
 ## Team changes
 
-- **ZAZA** helped with the community and feedback during NextGen (`21.11.2025` - `16.06.2026`). He left voluntarily after the era ended.
+- **ZAZA** helped with the community and feedback during NextGen (joined the server on `23.11.2025`, became staff roughly in late November or December 2025 until `16.06.2026`). He left voluntarily after the era ended.
 - **Lovey0x** (`Lovey0x81nary`, co-owner) and **Kors** (`Kros`, administrator and "manager") were removed from their posts on `21.10.2026` and ended their participation in `S.H.I.T.` (`Sorrel Hub Internal Team`).
 
 ## Brand and licenses

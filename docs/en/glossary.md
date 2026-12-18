@@ -36,7 +36,7 @@ Former Admin and "Manager" of Sorrel Hub (`SH`). Removed from the role on `21.10
 
 ## ZAZA
 
-Former staff member and friend of the project (`21.11.2025` to `16.06.2026`, helped with community and feedback). Stepped down voluntarily after the end of the `NextGen` era; a genuinely good guy.
+Former staff member and friend of the project (joined the server on `23.11.2025`, became staff roughly in late November or December 2025 until `16.06.2026`, helped with community and feedback). Stepped down voluntarily after the end of the `NextGen` era; a genuinely good guy.
 
 ## Simple ESP
 

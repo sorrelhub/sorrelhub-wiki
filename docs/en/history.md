@@ -58,7 +58,7 @@ Winner's Discord account, which anchored the Sorrel Hub server base, received a 
 
 ### 21.11
 
-Start of the `Sorrel Hub: NextGen` reboot era (`NSW x SH` served briefly as a transition name). `Lovey0x` became co-owner, and ZAZA joined the staff at the start of the era.
+Start of the `Sorrel Hub: NextGen` reboot era (`NSW x SH` served briefly as a transition name). `Lovey0x` became co-owner.
 
 ### 22.11
 
@@ -74,6 +74,8 @@ Facts:
 - current status: discontinued
 - key system: active at the time (old key: `burbok`)
 - the script itself still works since it is hosted on a GitHub repository
+
+On the same day, ZAZA joined the server (later becoming staff around late November or December).
 
 ### 24.11
 
