@@ -17,6 +17,7 @@ title: Продукты
 Основные этапы:
 
 - `24.11.2025`: анонс первого сайта Sorrel Hub с упоминанием `WinWare`.
+- `20.12.2025`: создан Telegram-канал `WinWare`.
 - `WinWare Pre-Alpha Test`: анонсирован `31.12.2025` и повторно открыт `01.01.2026`.
 
 <img src="../../assets/products/winware-circles.png" width="96" alt="WinWare icon"> <img src="../../assets/products/winware-circles-bw.png" width="96" alt="WinWare monochrome icon"> <img src="../../assets/products/winware-w.png" width="96" alt="WinWare W icon"> <img src="../../assets/products/winware-ww-lightning.png" width="160" alt="WW logo lightning"> <img src="../../assets/products/winware-ww-glow.jpg" width="160" alt="WW logo glow">
@@ -81,7 +82,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sorrelhub/CarEx/refs/
 - **Исходники**: закрытые
 - **Релиз**: приватный (только для СХ и его продуктов)
 
-Приватный слой защиты скриптов и программ исключительно для Sorrel Hub и его продуктов, а также VPN-направление и отдельный серверный античит `SHProtect AntiCheat`.
+Приватный слой защиты скриптов и программ исключительно для Sorrel Hub и его продуктов, а также VPN-направление (`SHProtect VPN`, основан `01.09.2026`; его Telegram-канал позже переделан в `SHProtect`) и отдельный серверный античит `SHProtect AntiCheat`.
 
 <img src="../../assets/products/shprotect-logo.jpg" width="150" alt="SHProtect">
 

@@ -17,6 +17,7 @@ Roblox/Luau line focused on HvH, visuals, and gameplay modules.
 Known stages:
 
 - `24.11.2025`: announcement of the first Sorrel Hub website featuring `WinWare`.
+- `20.12.2025`: the `WinWare` Telegram channel was created.
 - `WinWare Pre-Alpha Test`: announced `31.12.2025` and reopened `01.01.2026`.
 
 <img src="../../assets/products/winware-circles.png" width="96" alt="WinWare icon"> <img src="../../assets/products/winware-circles-bw.png" width="96" alt="WinWare monochrome icon"> <img src="../../assets/products/winware-w.png" width="96" alt="WinWare W icon"> <img src="../../assets/products/winware-ww-lightning.png" width="160" alt="WW logo lightning"> <img src="../../assets/products/winware-ww-glow.jpg" width="160" alt="WW logo glow">
@@ -81,7 +82,7 @@ Temporary name for an ngrok-style relay tunnel (`04.08.2026`, `sorreal.online`),
 - **Source code**: closed
 - **Release**: private (for SH and its products only)
 
-Private protection layer for scripts and apps exclusively for Sorrel Hub and its products, along with the VPN line and the standalone server-first `SHProtect AntiCheat`.
+Private protection layer for scripts and apps exclusively for Sorrel Hub and its products, along with the VPN line (`SHProtect VPN`, founded `01.09.2026`; its Telegram channel was later repurposed into `SHProtect`) and the standalone server-first `SHProtect AntiCheat`.
 
 <img src="../../assets/products/shprotect-logo.jpg" width="150" alt="SHProtect">
 

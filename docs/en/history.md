@@ -103,6 +103,10 @@ Roblox chat was blocked for users from Russia.
 
 Lovey0x put `LoveyWare` on an indefinite update pause while focusing on bypassing or adapting to the Roblox chat block in Russia.
 
+### 20.12
+
+The `WinWare` Telegram channel was created.
+
 ### 24.12
 
 First anniversary of Sorrel Hub (`24.12.2024`).
@@ -157,6 +161,10 @@ Sorrel Hub dropped the `NextGen` label and returned to plain `Sorrel Hub`, resta
 
 Following the end of the NextGen era, staff member ZAZA stepped down voluntarily.
 
+### 29.06
+
+The `Sorrel Hub` Telegram channel was created.
+
 ### 02.07
 
 `CarEx` / `Car Exploit` was created.
@@ -184,6 +192,10 @@ The first script in the `SH:Script` series was released for `Power Your City`.
 ### 23-24.08
 
 Created `CustomRPCLuau`: a universal Discord RPC script for Roblox via `Bloxstrap`.
+
+### 01.09
+
+The `SHProtect VPN` Telegram channel was created (founding date of `SHProtect VPN`); the channel was later repurposed into `SHProtect`.
 
 ### 21.10
 
