@@ -205,4 +205,4 @@ Lovey0x and Kors were removed from their posts and ended their participation in 
 
 ### 24.12
 
-`V2FpdA==`
+[SORREL HUB.TEASER](https://www.youtube.com/watch?v=QSpgM_7KZi0)

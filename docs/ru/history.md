@@ -205,4 +205,4 @@ Lovey0x и Kors сняты со своих постов и завершили у
 
 ### 24.12
 
-`0JbQtNC4`
+[SORREL HUB.TEASER](https://www.youtube.com/watch?v=QSpgM_7KZi0)
